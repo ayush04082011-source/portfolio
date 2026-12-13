@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush Vishwakarma — AI Engineer · Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Ayush Vishwakarma — Computer Science & Engineering student specializing in AI & ML and Full-Stack Web Development."
+  />
+  <meta name="theme-color" content="#05070d" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2305070d'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%2322d3ee' stroke-width='2.5'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%2322d3ee'%3EA%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Initial Entrance Loader -->
+  <div id="loader" class="pp-loader" aria-hidden="true">
+    <div class="pp-loader-orb"></div>
+    <p class="pp-loader-text">ENTERING THE WORLD</p>
+  </div>
+
+  <!-- Interactive Starfield & Plexus Constellation Canvas -->
+  <canvas id="bg-canvas" class="pp-canvas" aria-hidden="true"></canvas>
+  <div class="pp-ambient-glow" aria-hidden="true"></div>
+
+  <!-- Custom Cursor (Desktop Pointer Devices) -->
+  <div id="cursor-ring" class="pp-cursor" aria-hidden="true"></div>
+  <div id="cursor-dot" class="pp-cursor-dot" aria-hidden="true"></div>
+
+  <!-- Top Progress Line -->
+  <div class="pp-progress-track" aria-hidden="true">
+    <div id="progress-bar" class="pp-progress-fill"></div>
+  </div>
+
+  <!-- Top Fixed HUD Navbar -->
+  <header class="pp-nav" role="banner">
+    <a href="#/hero" class="pp-brand" data-nav="hero" aria-label="Ayush Vishwakarma Home">
+      <span class="pp-brand-dot" aria-hidden="true"></span>
+      <span>AYUSH VISHWAKARMA</span>
+    </a>
+
+    <nav class="pp-navlinks" aria-label="Primary sections">
+      <a href="#/about" class="pp-navlink" data-nav="about">about</a>
+      <a href="#/projects" class="pp-navlink" data-nav="projects">work</a>
+      <a href="#/experience" class="pp-navlink" data-nav="experience">journey</a>
+      <a href="#/skills" class="pp-navlink" data-nav="skills">stack</a>
+      <a href="#/contact" class="pp-navlink" data-nav="contact">contact</a>
+    </nav>
+
+    <button
+      id="mobile-menu-btn"
+      class="pp-menu-toggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="mobile-drawer"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Responsive Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="pp-mobile-drawer" aria-hidden="true">
+    <nav class="pp-mobile-nav" aria-label="Mobile sections">
+      <a href="#/hero" class="pp-mobile-link" data-nav="hero">
+        <span class="pp-mobile-idx">00</span>
+        <span>home</span>
+      </a>
+      <a href="#/about" class="pp-mobile-link" data-nav="about">
+        <span class="pp-mobile-idx">01</span>
+        <span>about</span>
+      </a>
+      <a href="#/projects" class="pp-mobile-link" data-nav="projects">
+        <span class="pp-mobile-idx">02</span>
+        <span>work</span>
+      </a>
+      <a href="#/experience" class="pp-mobile-link" data-nav="experience">
+        <span class="pp-mobile-idx">03</span>
+        <span>journey</span>
+      </a>
+      <a href="#/skills" class="pp-mobile-link" data-nav="skills">
+        <span class="pp-mobile-idx">04</span>
+        <span>stack</span>
+      </a>
+      <a href="#/contact" class="pp-mobile-link" data-nav="contact">
+        <span class="pp-mobile-idx">05</span>
+        <span>contact</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Full-Viewport Section Deck -->
+  <main id="deck" class="pp-deck">
+    <!-- 01. HERO -->
+    <section id="page-hero" class="pp-page pp-page--hero is-active" data-section="hero" aria-label="Hero">
+      <div class="pp-inner pp-hero-inner">
+        <div class="pp-status-pill">
+          <span class="pp-status-dot" aria-hidden="true"></span>
+          <span>OPEN TO WORK</span>
+        </div>
+
+        <p class="pp-eyebrow pp-eyebrow--cyan">
+          <span class="pp-eyebrow-dot" aria-hidden="true"></span>
+          <span>AI ENGINEER · WEB DEVELOPER</span>
+        </p>
+
+        <h1 class="pp-hero-title">
+          AYUSH<br />VISHWAKARMA
+        </h1>
+
+        <p class="pp-hero-bio">
+          I'm <strong>Ayush Vishwakarma</strong>, a Computer Science and Engineering student
+          specializing in <strong>AI &amp; ML</strong> with a strong focus on
+          <strong>Full-Stack Development</strong>. I build modern, responsive web applications
+          and practical AI-powered solutions.
+        </p>
+
+        <div class="pp-cta-row">
+          <a href="#/about" class="pp-btn pp-btn--primary" data-nav="about">
+            <span>About me</span>
+            <span aria-hidden="true">↘</span>
+          </a>
+          <a href="#/projects" class="pp-btn pp-btn--ghost" data-nav="projects">
+            <span>See the work</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT -->
+    <section id="page-about" class="pp-page" data-section="about" aria-label="About">
+      <div class="pp-inner">
+        <div class="pp-about-grid">
+          <div class="pp-about-copy">
+            <p class="pp-eyebrow pp-eyebrow--purple">001 — WHO</p>
+            <h2 class="pp-section-title">
+              Building practical AI &amp; full-stack products.
+            </h2>
+            <p class="pp-body-copy">
+              I'm a Computer Science and Engineering student pursuing my B.Tech at
+              <strong>Baderia Global Institute of Engineering &amp; Management (RGPV University)</strong>,
+              currently honing my skills as a <strong>Full-Stack Developer</strong> focused on
+              practical, user-friendly web applications.
+            </p>
+            <p class="pp-body-copy">
+              My work revolves around <strong>HTML, CSS, JavaScript, and React</strong> with
+              <strong>Python</strong> on the backend. I enjoy crafting responsive interfaces with
+              <strong>Tailwind CSS</strong> and <strong>Chart.js</strong> while sharpening my
+              engineering fundamentals through hands-on builds.
+            </p>
+          </div>
+
+          <div class="pp-stat-stack">
+            <article class="pp-glass-card pp-stat-card">
+              <div class="pp-stat-value pp-stat-value--gradient">8.0</div>
+              <div class="pp-stat-label">CGPA · B.Tech CSE (AI &amp; ML)</div>
+              <div class="pp-stat-sub">RGPV University · BGIEM</div>
+            </article>
+
+            <article class="pp-glass-card pp-stat-card">
+              <div class="pp-stat-value">4+</div>
+              <div class="pp-stat-label">Projects Shipped · Live AI &amp; Web Apps</div>
+              <div class="pp-stat-sub">Full-stack builds deployed on Vercel &amp; GitHub</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. WORK / PROJECTS -->
+    <section id="page-projects" class="pp-page" data-section="projects" aria-label="Selected Work">
+      <div class="pp-inner">
+        <div class="pp-section-head">
+          <div>
+            <p class="pp-eyebrow pp-eyebrow--purple">002 — BUILDS</p>
+            <h2 class="pp-section-title">Selected work.</h2>
+          </div>
+          <p class="pp-section-hint">Click any project card to inspect details, languages &amp; links.</p>
+        </div>
+
+        <div id="projects-grid" class="pp-projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04. JOURNEY / EXPERIENCE & EDUCATION -->
+    <section id="page-experience" class="pp-page" data-section="experience" aria-label="Journey">
+      <div class="pp-inner">
+        <p class="pp-eyebrow pp-eyebrow--cyan">003 — JOURNEY</p>
+        <h2 class="pp-section-title">The path so far.</h2>
+
+        <div id="timeline-list" class="pp-timeline">
+          <article class="pp-timeline-item">
+            <span class="pp-timeline-dot pp-timeline-dot--cyan" aria-hidden="true"></span>
+            <p class="pp-timeline-tag pp-timeline-tag--cyan">HACKATHON · 2026</p>
+            <h3 class="pp-timeline-title">Edvinci AI Hackathon — StudyAnchor AI</h3>
+            <p class="pp-timeline-desc">
+              Built and deployed an interactive AI tutor for the <strong>AI for Learning (PS-01)</strong>
+              track that generates questions from a student's own material, grades typed answers,
+              and surfaces real comprehension gaps using a Python backend and Vercel frontend.
+            </p>
+          </article>
+
+          <article class="pp-timeline-item">
+            <span class="pp-timeline-dot pp-timeline-dot--purple" aria-hidden="true"></span>
+            <p class="pp-timeline-tag pp-timeline-tag--purple">FULL-STACK &amp; DSA · ONGOING</p>
+            <h3 class="pp-timeline-title">AI Product Engineering &amp; LeetCode Practice</h3>
+            <p class="pp-timeline-desc">
+              Engineered <strong>SmartBuy AI</strong> for multi-platform e-commerce pricing
+              intelligence alongside responsive JavaScript web apps, while strengthening Data
+              Structures &amp; Algorithms in <strong>Java</strong> on
+              <a
+                href="https://leetcode.com/u/Ayush_vish_28/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pp-inline-link"
+              >LeetCode ↗</a>.
+            </p>
+          </article>
+
+          <article class="pp-timeline-item">
+            <span class="pp-timeline-dot pp-timeline-dot--muted" aria-hidden="true"></span>
+            <p class="pp-timeline-tag pp-timeline-tag--muted">EDUCATION · B.TECH CSE (AI &amp; ML)</p>
+            <h3 class="pp-timeline-title">Baderia Global Institute of Engineering &amp; Management</h3>
+            <p class="pp-timeline-desc">
+              RGPV University · Specializing in Artificial Intelligence &amp; Machine Learning ·
+              <strong>8.0 CGPA</strong>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. STACK / SKILLS -->
+    <section id="page-skills" class="pp-page" data-section="skills" aria-label="Tech Stack">
+      <div class="pp-inner">
+        <div class="pp-stack-grid">
+          <div class="pp-stack-info">
+            <p class="pp-eyebrow pp-eyebrow--purple">004 — STACK</p>
+            <h2 class="pp-section-title">An orbiting toolkit.</h2>
+            <p class="pp-body-copy pp-stack-lead">
+              Drag the sphere to give it a spin — a focused toolkit spanning modern frontend UI,
+              Python backends, DSA fundamentals, and AI engineering workflows.
+            </p>
+
+            <div class="pp-skill-table">
+              <div class="pp-skill-row">
+                <span class="pp-skill-key pp-skill-key--cyan">frontend</span>
+                <span class="pp-skill-val">HTML5 · CSS3 · JavaScript · React · Tailwind CSS · Chart.js</span>
+              </div>
+              <div class="pp-skill-row">
+                <span class="pp-skill-key pp-skill-key--purple">backend</span>
+                <span class="pp-skill-val">Python · FastAPI · REST APIs</span>
+              </div>
+              <div class="pp-skill-row">
+                <span class="pp-skill-key pp-skill-key--cyan">languages</span>
+                <span class="pp-skill-val">Java (DSA) · Python (Basic) · C++ (Basic)</span>
+              </div>
+              <div class="pp-skill-row">
+                <span class="pp-skill-key pp-skill-key--purple">tools</span>
+                <span class="pp-skill-val">Gemini · Claude · Antigravity · ChatGPT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pp-sphere-stage">
+            <div class="pp-sphere-ring" aria-hidden="true"></div>
+            <div
+              id="skill-sphere"
+              class="pp-sphere"
+              role="region"
+              aria-label="Interactive 3D skill cloud"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CONTACT -->
+    <section id="page-contact" class="pp-page pp-page--contact" data-section="contact" aria-label="Contact">
+      <div class="pp-inner pp-contact-inner">
+        <p class="pp-eyebrow pp-eyebrow--cyan">005 — LET'S TALK</p>
+        <h2 class="pp-contact-title">
+          LET'S BUILD<br />SOMETHING
+        </h2>
+
+        <div class="pp-contact-actions">
+          <a href="mailto:ayush04082011@gmail.com" class="pp-btn pp-btn--gradient">
+            <span>Say hi</span>
+            <span aria-hidden="true">✦</span>
+          </a>
+        </div>
+
+        <div class="pp-email-row">
+          <a href="mailto:ayush04082011@gmail.com" class="pp-email-link">
+            ayush04082011@gmail.com
+          </a>
+          <button
+            id="copy-email-btn"
+            class="pp-copy-btn"
+            type="button"
+            data-email="ayush04082011@gmail.com"
+            aria-label="Copy email address"
+          >
+            Copy
+          </button>
+        </div>
+
+        <div class="pp-social-row">
+          <a
+            href="https://github.com/ayush04082011-source"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pp-social-link"
+          >
+            GitHub ↗
+          </a>
+          <a
+            href="https://www.linkedin.com/in/ayush-vishwakarma-9b90a3386/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pp-social-link"
+          >
+            LinkedIn ↗
+          </a>
+          <a
+            href="https://leetcode.com/u/Ayush_vish_28/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pp-social-link"
+          >
+            LeetCode ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="pp-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="pp-modal-backdrop" data-close-modal="true"></div>
+    <div class="pp-modal-card">
+      <button
+        id="modal-close-btn"
+        class="pp-modal-close"
+        type="button"
+        aria-label="Close project details"
+      >
+        ✕
+      </button>
+      <p id="modal-eyebrow" class="pp-eyebrow pp-eyebrow--cyan"></p>
+      <h3 id="modal-title" class="pp-modal-title"></h3>
+      <p id="modal-summary" class="pp-modal-summary"></p>
+
+      <div class="pp-modal-block">
+        <p class="pp-modal-label">HIGHLIGHTS</p>
+        <ul id="modal-highlights" class="pp-modal-list"></ul>
+      </div>
+
+      <div class="pp-modal-block">
+        <p class="pp-modal-label">LANGUAGES &amp; STACK</p>
+        <div id="modal-tags" class="pp-tag-list"></div>
+      </div>
+
+      <div id="modal-links" class="pp-modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Bottom Fixed HUD Bar -->
+  <footer class="pp-hud-bottom" role="contentinfo">
+    <div id="scroll-cue" class="pp-scroll-cue" aria-hidden="true">
+      <span id="scroll-cue-text">SCROLL TO TRAVEL · ↓</span>
+    </div>
+
+    <div class="pp-hud-controls">
+      <button id="prev-btn" class="pp-hud-arrow" type="button" aria-label="Previous section">
+        ← home
+      </button>
+
+      <div id="hud-dots" class="pp-hud-dots" role="tablist" aria-label="Section indicators"></div>
+
+      <button id="next-btn" class="pp-hud-arrow" type="button" aria-label="Next section">
+        about →
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/sphere.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
